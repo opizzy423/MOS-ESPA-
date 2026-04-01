@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        /* MENU */
+        nav {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 12px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* CONTAINER */
+        .container {
+            background: white;
+            margin: 20px auto;
+            padding: 20px;
+            width: 90%;
+            max-width: 500px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* IMAGE */
+        img {
+            border-radius: 50%;
+            margin-bottom: 10px;
+            border: 3px solid #333;
+        }
+
+        /* LIST */
+        ul.hobbies {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul.hobbies li {
+            padding: 6px;
+            margin: 5px 0;
+            background-color: #f0f0f0;
+            border-radius: 5px;
+        }
+
+        /* FORM */
+        input, textarea {
+            width: 90%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        input[type="submit"] {
+            background-color: blue;
+            color: white;
+            border: none;
+            margin-top: 10px;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <nav>
+        <h2>My Profile</h2>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- BIO -->
+    <div class="container">
+        <h1>My Bio</h1>
+
+        <img src="me.jpg" alt="My Picture" width="150" height="150">
+
+        <p><strong>Name:</strong> OLANIYAN SODIQ GBOLAHAN</p>
+        <p><strong>Email:</strong> olaniyangbolahan62@gmail.com</p>
+        <p><strong>Phone:</strong> 07073329417</p>
+        <p><strong>Location:</strong> Nigeria</p>
+        <p><strong>About Me:</strong> I am a student of Building Technology. I am passionate about learning new skills and improving myself.</p>
+
+        <h3>Hobbies</h3>
+        <ul class="hobbies">
+            <li>Reading</li>
+            <li>Football</li>
+            <li>Coding</li>
+        </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="container">
+        <h2>Contact Me</h2>
+
+        <form>
+            <label>Full Name:</label><br>
+            <input type="text" name="yourfullname"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" name="email"><br><br>
+
+            <label>Message:</label><br>
+            <textarea name="message" rows="5"></textarea><br><br>
+
+            <input type="submit" value="Send">
+        </form>
+    </div>
+
+</body>
+</html>
